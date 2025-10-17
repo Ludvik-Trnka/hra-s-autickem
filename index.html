@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Neon Road — Autíčko vs. překážky</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="brand">
+      <span class="logo">🚗</span>
+      <h1>Neon Road</h1>
+      <span class="subtitle">objížděj, sbírej, vládni</span>
+    </header>
+
+    <div class="hud">
+      <div class="badge">Skóre: <span id="score">0</span></div>
+      <div class="badge">Nejlepší: <span id="best">0</span></div>
+      <div class="badge">Rychlost: <span id="speed">1.0</span>x</div>
+
+      <label class="badge select-wrap" title="Změnit obtížnost">
+        Obtížnost:
+        <select id="difficulty" aria-label="Obtížnost">
+          <option value="easy">Easy</option>
+          <option value="normal" selected>Normal</option>
+          <option value="hard">Hard</option>
+        </select>
+      </label>
+
+      <button class="btn" id="pauseBtn">⏸︎ Pauza</button>
+      <button class="btn" id="restartBtn">↻ Restart</button>
+    </div>
+
+    <!-- Aktivní efekty -->
+    <div class="effects" id="effects"></div>
+
+    <canvas id="game" width="360" height="640" aria-label="Hra s autíčkem"></canvas>
+
+    <div class="keys badge">
+      ←/A a →/D = řízení · Space = pauza · R = restart · Power-upy: 🛡 ⏳ 🧲 💨 💖 👻 💥 🔻 ⭐
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
